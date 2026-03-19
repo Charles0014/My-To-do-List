@@ -1,0 +1,66 @@
+h1{
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    background-color: rgb(52, 56, 243);
+    font-weight: bold;
+    margin: 0;
+    color: white;
+}
+
+
+
+#InputBar{
+    text-align: center;
+    padding: 8px;
+     background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#taskField{
+    width: 300px;
+    padding: 8px;
+    font-size: 16px;
+ 
+}
+
+#addBtn{
+    height: 40px;
+    width: 150px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#addBtn:hover{
+    background-color: rgb(180, 180, 180) ;
+}
+
+body{
+  background: #a2b6fa;
+}
+
+#tasks {
+    list-style-type: none;
+}
+#tasks li{
+    margin-bottom: 10px;
+}
+#tasks li span {
+    font-size: 20px;
+    font-family: Verdana, sans-serif;
+    
+}
+
+#tasks li button{
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+}
+
+#tasks li input[type="checkbox"]{
+    transform: scale(1.5);
+     margin-right: 10px;
+}
+
